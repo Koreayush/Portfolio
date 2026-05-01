@@ -15,43 +15,29 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Research Analyst / Data Engineer</h4>
+                <h5>Virtue Byte .Pvt .Ltd</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>2024 - NOW</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Translated business requirements into scalable analytics and data engineering solutions.
+              Built and maintained batch and streaming data pipelines using Python, SQL, and AWS.
+              Improved data reliability and processing efficiency through structured data modelling.
+              Automated reporting workflows, increasing operational efficiency by 30%.
+              Worked with large-scale datasets to support machine learning and analytics systems.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>B.E. Computer Science (Cyber Security)</h4>
+                <h5>Gh Raisoni College of Engineering and Management</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>2021 - 2025</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
-            </p>
-          </div>
-          <div className="career-info-box">
-            <div className="career-info-in">
-              <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
-              </div>
-              <h3>NOW</h3>
-            </div>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              CGPA: 7.38. Relevant Coursework: Data Structures & Algorithms, DBMS, SQL, Computer Networks, Operating Systems, Statistics, Probability.
             </p>
           </div>
         </div>

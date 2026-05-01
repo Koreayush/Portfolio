@@ -87,24 +87,24 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
 
             <div className="what-content-in">
-              <h3>DEVELOP</h3>
-              <h4>Description</h4>
+              <h3>AI & ML</h3>
+              <h4>Specializing in Generative AI</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae.
+                Building end-to-end machine learning pipelines, RAG-based applications, and cloud-deployed AI solutions with a focus on LLMs and agentic workflows.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">JavaScript</div>
-                <div className="what-tags">TypeScript</div>
-                <div className="what-tags">Three.js</div>
-                <div className="what-tags">React</div>
-                <div className="what-tags">Css</div>
-                <div className="what-tags">Node.js</div>
-                <div className="what-tags">Next.js</div>
-                <div className="what-tags">Express.js</div>
-                <div className="what-tags">PHP</div>
-                <div className="what-tags">MySql</div>
+                <div className="what-tags">Python</div>
+                <div className="what-tags">ML</div>
+                <div className="what-tags">NLP</div>
+                <div className="what-tags">LLMs</div>
+                <div className="what-tags">LangChain</div>
+                <div className="what-tags">LangGraph</div>
+                <div className="what-tags">ChromaDB</div>
+                <div className="what-tags">Vector DB</div>
+                <div className="what-tags">Prompt Eng.</div>
+                <div className="what-tags">RAG Pipelines</div>
+                <div className="what-tags">Agentic Workflows</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -128,22 +128,22 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>DESIGN</h3>
-              <h4>Description</h4>
+              <h3>DATA ENG</h3>
+              <h4>Scalable Systems</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae
+                Designing scalable, distributed systems and maintaining batch and streaming data pipelines using SQL, AWS, and API-driven architectures.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Blender</div>
-                <div className="what-tags">Zbrush</div>
-                <div className="what-tags">UI Design</div>
-                <div className="what-tags">Motion</div>
-                <div className="what-tags">Rigging</div>
-                <div className="what-tags">3D Animation</div>
-                <div className="what-tags">Character Design</div>
-                <div className="what-tags">Modelling</div>
+                <div className="what-tags">SQL</div>
+                <div className="what-tags">PostgreSQL</div>
+                <div className="what-tags">SQLite</div>
+                <div className="what-tags">AWS ECS/S3</div>
+                <div className="what-tags">Docker</div>
+                <div className="what-tags">CI/CD</div>
+                <div className="what-tags">REST APIs</div>
+                <div className="what-tags">Microservices</div>
+                <div className="what-tags">Distributed Systems</div>
               </div>
               <div className="what-arrow"></div>
             </div>

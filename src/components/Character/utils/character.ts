@@ -34,6 +34,47 @@ const setCharacter = (
                 child.castShadow = true;
                 child.receiveShadow = true;
                 mesh.frustumCulled = true;
+
+                const name = child.name.toUpperCase();
+
+                if (name.includes("SHIRT")) {
+                  const newMaterial = new THREE.MeshPhysicalMaterial({
+                    color: "#FF8C00", // Orange
+                    roughness: 0.5,
+                    metalness: 0,
+                  });
+                  child.material = newMaterial;
+                }
+
+                if (name.includes("PANTS") || name.includes("BOTTOM")) {
+                  const newMaterial = new THREE.MeshPhysicalMaterial({
+                    color: "#000000", // Black
+                    roughness: 0.8,
+                    metalness: 0,
+                  });
+                  child.material = newMaterial;
+                }
+
+                if (name.includes("SKIN") || name.includes("BODY") || name.includes("HEAD")) {
+                  // Only apply if it's not already handled by shirt/pants
+                  if (!name.includes("SHIRT") && !name.includes("PANTS") && !name.includes("BOTTOM")) {
+                    const newMaterial = new THREE.MeshPhysicalMaterial({
+                      color: "#FFE0BD", // Fair Skin Tone
+                      roughness: 0.4,
+                      metalness: 0,
+                    });
+                    child.material = newMaterial;
+                  }
+                }
+
+                if (name.includes("SHOES") || name.includes("FOOTWEAR") || name.includes("FEET")) {
+                  const newMaterial = new THREE.MeshPhysicalMaterial({
+                    color: "#808080", // Grey
+                    roughness: 0.5,
+                    metalness: 0,
+                  });
+                  child.material = newMaterial;
+                }
               }
             });
             resolve(gltf);
